@@ -1,116 +1,55 @@
-![Banner](https://capsule-render.vercel.app/api?type=venom&height=200&color=0:43cea2,100:185a9d&text=Hello,%20I'm%20Jyothis&textBg=false&desc=(he/him)&descAlign=79&fontAlign=50&descAlignY=70&fontColor=f7f5f5)
-<!-- 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:43cea2,100:185a9d&text=Hello,%20I'm%20Jyothis&textBg=false&desc=(he/him)&descAlign=79&fontAlign=50&descAlignY=70&fontColor=f7f5f5" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:9796f0,100:b06ab3&text=Hello,%20I'm%20Jyothis&textBg=false&desc=(he/him)&descAlign=79&fontAlign=70&descAlignY=60&fontColor=1a1b27" />
-  <img alt="banner"/>
-</picture> -->
-<p align="center">I'm 19 y.o student from <strong><a href="https://www.google.com/travel/things-to-do?dest_src=ut&dest_mid=%2Fm%2F0byh8j">Kerala</a></strong>. I'm working on some hobby projects and trying to learn new stuffs!</p>
-<h3>Quick Links</h3>
-<a href="https://github.com/EverythingSuckz"><img src="https://img.shields.io/github/followers/EverythingSuckz.svg?style=social&label=Follow&maxAge=2592000" alt="" align="left"></a>
-
-<div align="left">
-    <a href="https://t.me/EverythingSuckz"><img src="https://img.shields.io/badge/@EverythingSuckz-30302f?style=flat-square&logo=telegram" alt="" srcset=""></a>
-    <a href="mailto:me@jyothis.gq"><img src="https://img.shields.io/badge/Mail%20me-30302f?style=fflat-square&logo=gmail" alt="" srcset=""></a>
-    <a href="https://twitter.com/JyothisJayanth"><img src="https://img.shields.io/badge/JyothisJayanth-30302f?style=flat-square&logo=twitter" alt="" srcset=""></a>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:43cea2%2C100:185a9d&text=Hello%2C%20I%27m%20Jyothis&textBg=false&desc=(he/him)&descAlign=79&fontAlign=50&descAlignY=70&fontColor=f7f5f5" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:7ee8c4%2C100:7ab8f5&text=Hello%2C%20I%27m%20Jyothis&textBg=false&desc=(he/him)&descAlign=79&fontAlign=50&descAlignY=70&fontColor=1a1b27" />
+    <img alt="Hello, I'm Jyothis (he/him)" src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:7ee8c4%2C100:7ab8f5&text=Hello%2C%20I%27m%20Jyothis&textBg=false&desc=(he/him)&descAlign=79&fontAlign=50&descAlignY=70&fontColor=1a1b27" />
+  </picture>
+  <p align="center">Software engineer from <b>Kerala</b>, now living in Canada. Most people online know me as <b>wrench</b>.</p>
 </div>
 
-<h2>⚡️ A Few Quick Facts</h2>
-<br>
-<a href="https://github.com/EverythingSuckz"><img align="right" height="auto" width="40%" src="https://www.teahub.io/photos/full/288-2885603_synthwave-wallpaper-gif.gif" style="right:0px" /></a>
+## A few quick facts
 
-<ul>
-    <li>🔭 I’m currently learning <a href="https://www.rust-lang.org">rust</a> and you can find the stuffs I made <a href="https://telegram.dog/s/wrench_works"><b>here</b></a></li>
-    <li>🧐 Currently mastering <strong>Python</strong> and learning <strong>Rust</strong></li>
-    <li>👨‍💻 Most of my projects are based on Python.</li>
-    <li>📺 I love <b>watching movies and tv shows including anime</a></b>.</li>
-    <li>💬 I mostly use <strong><a href="http://telegram.dog/EverythingSuckz" target="_blank" rel="noopener noreferrer">Telegram</a></strong>.</li>
-    <li>💡 <s><b>Follow</b>ing <b>me</b> is WORTHLESS.</s></li>
-    <li>😅 Fun Fact: I listen to gym songs and code to cope with the small workout schedule</li>
-</ul>
+- I started coding in high school during the pandemic, making Telegram bots. [The one I still maintain](https://github.com/EverythingSuckz/TG-FileStreamBot) has around 2k stars.
+- I learn by building things, even if I'm the only one who'll ever use them.
+- My coding agents can't commit anything until I say yes. I built [Nod](https://github.com/EverythingSuckz/Nod) for that.
+- I've been rebuilding the Windows 11 controls in Rust. You can [try them in the browser](https://gpui-kit-winui.wrench.rocks/).
+- I love story mode games.
+- ~~**Follow**ing **me** is WORTHLESS.~~
 
-<h2>📌 Todo</h2>
+## Todo
 
-- [x] 💬Contributions
-- [ ] 🎓Completed my Studies
-- [x] 🎯Created My Own Repository
-- [ ] 👨‍💻 Do an internship
+- [x] Create my own repository
+- [x] Contribute to someone else's
+- [x] Complete my studies
+- [x] Do an internship
+- [x] Get a job
+- [x] Get laid off
+- [ ] Get another job
+- [ ] Enjoy life
+- [ ] Make a ton of money
 
+## Skills
 
-<h2 id=lang>Skills</h2>
+![Go, Rust, TypeScript, Python, Kotlin, React, Next.js, Tailwind CSS, PostgreSQL, Docker, Bun, Cloudflare](https://skillicons.dev/icons?i=go,rust,ts,python,kotlin,react,nextjs,tailwind,postgres,docker,bun,cloudflare)
 
+## Find me
 
-**Languages**
+[![wrench.rocks](https://img.shields.io/badge/wrench.rocks-30302f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://wrench.rocks)
+[![Mail me](https://img.shields.io/badge/Mail%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:me@wrench.rocks)
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/EverythingSuckz)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/absolute_wrench)
 
-![My Skills](https://skillicons.dev/icons?i=python,go,js,ts,rust,dart,kotlin,java,bash,md,html,css&perline=10)
+## GitHub stats
 
-
-**Frameworks**
-
-![My Skills](https://skillicons.dev/icons?i=fastapi,django,flask,react,svelte,&perline=10)
-
-
-**Databases**
-
-![My Skills](https://skillicons.dev/icons?i=postgresql,mongodb,mysql,sqlite&perline=10)
-
-**Tools**
-
-![My Skills](https://skillicons.dev/icons?i=docker,figma,vscode,git,github,gitlab,linux,android&perline=10)
-
-**Cloud**
-
-![My Skills](https://skillicons.dev/icons?i=heroku,vercel,netlify,aws,azure&perline=10)
-
-
-**Others**
-
-![My Skills](https://skillicons.dev/icons?i=latex,regex&perline=10)
-
-
-
-<h2>🖼 Profile Links</h2>
-<p>
-    <a href="http://t.me/EverythingSuckz" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="" srcset=""></a>
-    <a href="https://discordapp.com/users/725668534008676403"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt=""></a>
-    <a href="https://twitter.com/JyothisJayanth"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt=""></a>
-    <a href="https://gitlab.com/EverythingSuckz"><img src="https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&logo=gitlab&logoColor=white" alt="" srcset=""></a>
-    <a href="https://open.spotify.com/user/h3dnsm3a6xwphxuyrl3q12qjb"><img src="https://img.shields.io/badge/Spotify-1ED760?&style=for-the-badge&logo=spotify&logoColor=white" alt="" srcset=""></a>
-    <a href="https://steamcommunity.com/id/EverythingSuckz"><img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" alt="" srcset=""></a>
-    <a href="https://everythingsuckz.itch.io"><img src="https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="" srcset=""></a>
-    <a href="https://www.reddit.com/u/_EverythingSuckz"><img alt="Reddit" src="https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=Reddit&logoColor=white"/></a>
-    <img src="https://img.shields.io/badge/Crunchyroll-F47521?style=for-the-badge&logo=crunchyroll&logoColor=white" alt="" srcset="">
-</p>
-
-<h2>☕️ Coffee? yes!</h2>
-<p>
-    <a href="https://www.buymeacoffee.com/EverythingSuckz" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" alt="Buy Me A Coffee" height="30px" ></a>
-    <a href="https://paypal.me/EverythingSuckz"><img src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="" height="30px"></a>
-</p>
-<!-- <img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="" style="border-radius: 5px; height: 30px;"> -->
-
-<h2>🎧  Now listening </h2>
-
-<a href="https://open.spotify.com/user/h3dnsm3a6xwphxuyrl3q12qjb"><img src="https://eris-pads-her-chest.vercel.app/api/spotify" alt="wrench's current Playing" width="90%" align="center" /></a>
-
-<h2 align="center">📈 My Github Stats! </h2>
-
-<div align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=EverythingSuckz&theme=highcontrast&fire=DD5523&ring=E1397B&sideLabels=65FDF6&currStreakLabel=F9D659&&background=141320" width="48%" />
-    <img src="https://bad-apple-github-readme.vercel.app/api?show_bg=1&username=everythingsuckz&show_icons=true&theme=radical" width="48%" />
-</div>  
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EverythingSuckz&hide=dockerfile&theme=radical" alt="" srcset="" align="center" width="49%">
-</div>  
-
-<div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="github-snake.svg" />
-  <img alt="github-snake" src="github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EverythingSuckz&theme=github_dark" />
+  <img alt="My GitHub contributions over the last year" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EverythingSuckz&theme=github" />
 </picture>
-</div>  
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EverythingSuckz/EverythingSuckz/output/github-snake-dark.svg" />
+  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/EverythingSuckz/EverythingSuckz/output/github-snake.svg" />
+</picture>
 
 ### Profile views
 
